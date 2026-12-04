@@ -3,7 +3,7 @@
 **Candidate Name:** Tryphaena Janee S
 **Institution & Roll Identifier:** College of Engineering Guindy Anna University | 2023103712
 **GitHub Repository Link:** https://github.com/Tryphy18/yubi_voice_agent_audit.git
-**Target Commit Hash:** 27bc070c9811f2c1b7725e10c61a3ba670e147ea
+**Target Commit Hash:** 505549f74cd260f98c4a376c82e6ee7e9c6bbf2b
 
 ## 1. Problem Definition
 A lender's voice agent places ~100,000 calls/day. Humans cannot listen to them all, yet one breach (threat, leaked balance, OTP request, calling at 2 AM) is a regulatory event. I built an auditor that inspects every call, assigns PASS / REVIEW / ESCALATE, and proves, by tests and runtime checks, that it never loses, double-counts or silently passes a call.
