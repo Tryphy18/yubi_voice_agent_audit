@@ -10,7 +10,14 @@ make run          # build + audit 20,000 synthetic calls + invariants + quality 
 # or
 docker build -t voiceaudit . && docker run --rm voiceaudit
 ```
+## Run without make (Windows PowerShell)
 
+Requires JDK 21.
+
+    mkdir out
+    javac -d out (Get-ChildItem -Recurse src -Filter *.java | ForEach-Object FullName)
+    java -cp out voiceaudit.AllTests
+    java -cp out voiceaudit.Main run --calls 20000
 Other targets: `make test` (23 tests), `make bench` (100,000 calls = one production day), `make clean`.
 Requires JDK 21 and `make`.
 
